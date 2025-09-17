@@ -1,0 +1,27 @@
+/* body{
+    width: 97.5vw;
+    height: 97vh;
+    min-height: 50vh;
+    margin: 0%;
+    padding: 0%;
+}
+.container{
+    width: 100%;
+    height: 100%;
+    background-color: azure;
+    margin: 0%;
+    padding: 0%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.amarelinha{
+    width: 30vw;
+    height: 30vh;
+    background-color: rgb(255, 0, 0);
+    margin: 0%;
+    padding: 0%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+} */

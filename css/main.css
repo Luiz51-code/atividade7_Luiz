@@ -1,0 +1,152 @@
+ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    min-height: 100vh;
+    gap: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    grid-template-areas:
+        "header header"
+        "main aside"
+        "footer footer";
+    grid-template-rows: auto 1fr auto;
+    grid-template-columns: 3fr 1fr;
+    padding: 15px;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+  
+header {
+    grid-area: header;
+}
+
+main {
+    grid-area: main;
+}
+
+aside {
+    grid-area: aside;
+}
+
+footer {
+    grid-area: footer;
+}
+
+ 
+header, nav, main, section, article, aside, footer {
+    background-color: #f8f4e9;
+    border: 2px solid #8b5a2b;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2, h3 {
+    color: #5a2b1d;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 1.8rem;
+    text-align: center;
+    padding: 10px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    border-bottom: 2px solid #8b5a2b;
+    padding-bottom: 8px;
+    margin-top: 20px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    flex-wrap: wrap;
+}
+
+nav li {
+    margin: 5px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #5a2b1d;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #e6d6bd;
+}
+
+
+article {
+    margin-bottom: 25px;
+    padding: 15px;
+    background-color: #fefdf9;
+    border-radius: 5px;
+}
+
+
+aside article {
+    background-color: #f0e8d8;
+    margin-bottom: 20px;
+}
+
+aside h3 {
+    color: #5a2b1d;
+    font-size: 1.2rem;
+}
+
+aside ul {
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+aside li {
+    margin-bottom: 8px;
+}
+
+
+footer {
+    text-align: center;
+    font-style: italic;
+    color: #5a2b1d;
+}
+
+
+@media (max-width: 768px) {
+    body {
+        grid-template-areas:
+            "header"
+            "main"
+            "aside"
+            "footer";
+        grid-template-columns: 1fr;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    nav li {
+        margin: 8px 0;
+    }
+} 
